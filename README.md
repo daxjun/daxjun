@@ -43,10 +43,6 @@ Ongoing research on medical imaging and surveillance. Code is private for now.
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
-## 🌱 Also exploring
-
-Optimization under uncertainty for [power distribution networks](https://github.com/daxjun/dnr_uncertainty).
-
 <div align="center">
 
 **Got an agent idea? [Let's talk](mailto:arjunkm309@gmail.com).**
